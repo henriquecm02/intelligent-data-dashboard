@@ -1,19 +1,19 @@
 {
   "analise": {
-    "data_referencia": "2026-12-02",
+    "data_referencia": "2026-12-03",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 5.5912,
-        "ultima_data": "2026-12-02",
+        "ultimo_valor": 5.6065,
+        "ultima_data": "2026-12-03",
         "dias_desde_ultimo_dado": 0,
         "dias_uteis_desde_ultimo_dado": 0,
-        "var_1d_pct": 0.41,
-        "var_7d_pct": -4.95,
-        "var_30d_pct": 3.14,
-        "var_12m_pct": 4.58,
+        "var_1d_pct": 0.27,
+        "var_7d_pct": -2.4,
+        "var_30d_pct": 2.06,
+        "var_12m_pct": 5.56,
         "min_30d": 5.4621,
         "max_30d": 5.9708,
         "anomalias": [
@@ -35,14 +35,14 @@
         "nome": "Euro (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 6.0698,
-        "ultima_data": "2026-12-02",
+        "ultimo_valor": 6.0696,
+        "ultima_data": "2026-12-03",
         "dias_desde_ultimo_dado": 0,
         "dias_uteis_desde_ultimo_dado": 0,
-        "var_1d_pct": 0.24,
-        "var_7d_pct": -5.77,
-        "var_30d_pct": 0.29,
-        "var_12m_pct": -2.19,
+        "var_1d_pct": -0.0,
+        "var_7d_pct": -3.72,
+        "var_30d_pct": -1.31,
+        "var_12m_pct": -1.99,
         "min_30d": 6.0391,
         "max_30d": 6.5076,
         "anomalias": [
@@ -71,7 +71,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2026-12-02",
+        "ultima_data": "2026-12-03",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -115,9 +115,9 @@
       {
         "indicador": "dolar",
         "tipo": "variacao",
-        "severidade": "alta",
-        "mensagem": "Dólar comercial (venda, PTAX) variou -4,95% em 7 dias (limite 2,0%).",
-        "valor": -4.95
+        "severidade": "media",
+        "mensagem": "Dólar comercial (venda, PTAX) variou -2,40% em 7 dias (limite 2,0%).",
+        "valor": -2.4
       },
       {
         "indicador": "dolar",
@@ -136,9 +136,9 @@
       {
         "indicador": "euro",
         "tipo": "variacao",
-        "severidade": "alta",
-        "mensagem": "Euro (venda, PTAX) variou -5,77% em 7 dias (limite 2,0%).",
-        "valor": -5.77
+        "severidade": "media",
+        "mensagem": "Euro (venda, PTAX) variou -3,72% em 7 dias (limite 2,0%).",
+        "valor": -3.72
       },
       {
         "indicador": "euro",
@@ -178,14 +178,14 @@
     ]
   },
   "saude": {
-    "execucoes": 14,
-    "ultima_execucao": "2026-12-02T17:16:29+00:00",
+    "execucoes": 15,
+    "ultima_execucao": "2026-12-03T21:22:34+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.57,
+    "duracao_mediana_s": 3.76,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
-    "linhas_novas_ultima": 5
+    "linhas_novas_ultima": 3
   },
   "resumo": null
 }
