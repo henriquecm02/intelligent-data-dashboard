@@ -1,4 +1,4 @@
-# Indicadores econômicos · referência 2026-12-03
+# Indicadores econômicos · referência 2026-12-04
 
 ## Resumo (gerado por IA)
 
@@ -15,7 +15,7 @@ _Não gerado nesta execução (sem GEMINI_API_KEY)._
 
 | Indicador | Último | Referência | Acumulado 12 meses | No ano |
 |---|---|---|---|---|
-| Meta Selic (Copom) | 13,75% a.a. | 2026-12-03 | — | — |
+| Meta Selic (Copom) | 13,75% a.a. | 2026-12-04 | — | — |
 | IPCA (variação mensal) | 0,14% | 2026-10 | 4,63% | 4,10% |
 | IGP-M (variação mensal) | 1,24% | 2026-11 | 6,26% | 6,28% |
 
@@ -33,8 +33,8 @@ _Não gerado nesta execução (sem GEMINI_API_KEY)._
 
 ## Saúde da coleta
 
-- Última execução: 2026-12-03T21:22:34+00:00 (0,0 h atrás)
-- Duração mediana: 3,76 s · taxa de sucesso: 100,0% · 15 execuções registradas
+- Última execução: 2026-12-04T10:56:48+00:00 (0,0 h atrás)
+- Duração mediana: 3,57 s · taxa de sucesso: 100,0% · 16 execuções registradas
 - Intervalo mediano entre coletas: 23,9 h
 
 _Fonte: Banco Central do Brasil, SGS (api.bcb.gov.br)._
