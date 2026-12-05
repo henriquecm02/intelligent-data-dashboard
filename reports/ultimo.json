@@ -1,28 +1,22 @@
 {
   "analise": {
-    "data_referencia": "2026-12-04",
+    "data_referencia": "2026-12-05",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 5.6065,
-        "ultima_data": "2026-12-03",
+        "ultimo_valor": 5.6934,
+        "ultima_data": "2026-12-04",
         "dias_desde_ultimo_dado": 1,
-        "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": 0.27,
-        "var_7d_pct": -2.4,
-        "var_30d_pct": 2.06,
-        "var_12m_pct": 5.56,
+        "dias_uteis_desde_ultimo_dado": 0,
+        "var_1d_pct": 1.55,
+        "var_7d_pct": 2.71,
+        "var_30d_pct": 3.94,
+        "var_12m_pct": 7.52,
         "min_30d": 5.4621,
         "max_30d": 5.9708,
         "anomalias": [
-          {
-            "data": "2026-10-05",
-            "variacao_pct": -4.55,
-            "z": -8.2,
-            "valor": 4.9859
-          },
           {
             "data": "2026-10-26",
             "variacao_pct": 9.19,
@@ -35,23 +29,17 @@
         "nome": "Euro (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 6.0696,
-        "ultima_data": "2026-12-03",
+        "ultimo_valor": 6.1728,
+        "ultima_data": "2026-12-04",
         "dias_desde_ultimo_dado": 1,
-        "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": -0.0,
-        "var_7d_pct": -3.72,
-        "var_30d_pct": -1.31,
-        "var_12m_pct": -1.99,
+        "dias_uteis_desde_ultimo_dado": 0,
+        "var_1d_pct": 1.7,
+        "var_7d_pct": 1.78,
+        "var_30d_pct": 0.29,
+        "var_12m_pct": -0.14,
         "min_30d": 6.0391,
         "max_30d": 6.5076,
         "anomalias": [
-          {
-            "data": "2026-10-05",
-            "variacao_pct": -4.96,
-            "z": -10.2,
-            "valor": 5.5897
-          },
           {
             "data": "2026-10-26",
             "variacao_pct": 8.98,
@@ -71,7 +59,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2026-12-04",
+        "ultima_data": "2026-12-05",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -116,15 +104,8 @@
         "indicador": "dolar",
         "tipo": "variacao",
         "severidade": "media",
-        "mensagem": "Dólar comercial (venda, PTAX) variou -2,40% em 7 dias (limite 2,0%).",
-        "valor": -2.4
-      },
-      {
-        "indicador": "dolar",
-        "tipo": "anomalia",
-        "severidade": "media",
-        "mensagem": "Dólar comercial (venda, PTAX): variação diária atípica de -4,55% em 2026-10-05 (z = -8,2).",
-        "valor": -4.55
+        "mensagem": "Dólar comercial (venda, PTAX) variou +2,71% em 7 dias (limite 2,0%).",
+        "valor": 2.71
       },
       {
         "indicador": "dolar",
@@ -132,20 +113,6 @@
         "severidade": "media",
         "mensagem": "Dólar comercial (venda, PTAX): variação diária atípica de +9,19% em 2026-10-26 (z = 13,1).",
         "valor": 9.19
-      },
-      {
-        "indicador": "euro",
-        "tipo": "variacao",
-        "severidade": "media",
-        "mensagem": "Euro (venda, PTAX) variou -3,72% em 7 dias (limite 2,0%).",
-        "valor": -3.72
-      },
-      {
-        "indicador": "euro",
-        "tipo": "anomalia",
-        "severidade": "media",
-        "mensagem": "Euro (venda, PTAX): variação diária atípica de -4,96% em 2026-10-05 (z = -10,2).",
-        "valor": -4.96
       },
       {
         "indicador": "euro",
@@ -178,14 +145,14 @@
     ]
   },
   "saude": {
-    "execucoes": 16,
-    "ultima_execucao": "2026-12-04T10:56:48+00:00",
+    "execucoes": 17,
+    "ultima_execucao": "2026-12-05T03:22:34+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.57,
+    "duracao_mediana_s": 3.38,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
-    "linhas_novas_ultima": 1
+    "linhas_novas_ultima": 3
   },
   "resumo": null
 }
