@@ -1,19 +1,19 @@
 {
   "analise": {
-    "data_referencia": "2026-12-10",
+    "data_referencia": "2026-12-11",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 5.6853,
-        "ultima_data": "2026-12-09",
+        "ultimo_valor": 5.7344,
+        "ultima_data": "2026-12-10",
         "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": -1.51,
-        "var_7d_pct": 1.68,
-        "var_30d_pct": 3.1,
-        "var_12m_pct": 4.18,
+        "var_1d_pct": 0.86,
+        "var_7d_pct": 2.28,
+        "var_30d_pct": 2.69,
+        "var_12m_pct": 4.92,
         "min_30d": 5.543,
         "max_30d": 5.9708,
         "anomalias": [
@@ -29,14 +29,14 @@
         "nome": "Euro (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 6.1867,
-        "ultima_data": "2026-12-09",
+        "ultimo_valor": 6.1834,
+        "ultima_data": "2026-12-10",
         "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": -1.46,
-        "var_7d_pct": 1.93,
-        "var_30d_pct": 0.2,
-        "var_12m_pct": -2.52,
+        "var_1d_pct": -0.05,
+        "var_7d_pct": 1.87,
+        "var_30d_pct": -0.78,
+        "var_12m_pct": -2.83,
         "min_30d": 6.0391,
         "max_30d": 6.5076,
         "anomalias": [
@@ -59,7 +59,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2026-12-10",
+        "ultima_data": "2026-12-11",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -102,6 +102,13 @@
     "alertas": [
       {
         "indicador": "dolar",
+        "tipo": "variacao",
+        "severidade": "media",
+        "mensagem": "Dólar comercial (venda, PTAX) variou +2,28% em 7 dias (limite 2,0%).",
+        "valor": 2.28
+      },
+      {
+        "indicador": "dolar",
         "tipo": "anomalia",
         "severidade": "media",
         "mensagem": "Dólar comercial (venda, PTAX): variação diária atípica de +9,19% em 2026-10-26 (z = 13,1).",
@@ -138,10 +145,10 @@
     ]
   },
   "saude": {
-    "execucoes": 20,
-    "ultima_execucao": "2026-12-10T10:11:49+00:00",
+    "execucoes": 21,
+    "ultima_execucao": "2026-12-11T11:25:29+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.57,
+    "duracao_mediana_s": 3.76,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
