@@ -1,19 +1,19 @@
 {
   "analise": {
-    "data_referencia": "2026-12-16",
+    "data_referencia": "2026-12-17",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 5.7868,
-        "ultima_data": "2026-12-15",
+        "ultimo_valor": 5.7691,
+        "ultima_data": "2026-12-16",
         "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": 0.32,
-        "var_7d_pct": 0.25,
-        "var_30d_pct": 2.39,
-        "var_12m_pct": 7.3,
+        "var_1d_pct": -0.31,
+        "var_7d_pct": 1.47,
+        "var_30d_pct": 0.64,
+        "var_12m_pct": 5.85,
         "min_30d": 5.543,
         "max_30d": 5.9708,
         "anomalias": [
@@ -29,14 +29,14 @@
         "nome": "Euro (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 6.2208,
-        "ultima_data": "2026-12-15",
+        "ultimo_valor": 6.1643,
+        "ultima_data": "2026-12-16",
         "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": 0.4,
-        "var_7d_pct": -0.92,
-        "var_30d_pct": -0.2,
-        "var_12m_pct": -1.95,
+        "var_1d_pct": -0.91,
+        "var_7d_pct": -0.36,
+        "var_30d_pct": -2.31,
+        "var_12m_pct": -3.92,
         "min_30d": 6.0391,
         "max_30d": 6.5076,
         "anomalias": [
@@ -59,7 +59,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2026-12-16",
+        "ultima_data": "2026-12-17",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -138,10 +138,10 @@
     ]
   },
   "saude": {
-    "execucoes": 23,
-    "ultima_execucao": "2026-12-16T09:42:58+00:00",
+    "execucoes": 24,
+    "ultima_execucao": "2026-12-17T02:04:06+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.76,
+    "duracao_mediana_s": 3.78,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
