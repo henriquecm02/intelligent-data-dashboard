@@ -1,4 +1,4 @@
-# Indicadores econômicos · referência 2026-12-17
+# Indicadores econômicos · referência 2026-12-18
 
 ## Resumo (gerado por IA)
 
@@ -8,14 +8,14 @@ _Não gerado nesta execução (sem GEMINI_API_KEY)._
 
 | Indicador | Último | Data | 1 dia | 7 dias | 30 dias | 12 meses |
 |---|---|---|---|---|---|---|
-| Dólar comercial (venda, PTAX) | R$ 5,7691 | 2026-12-16 | -0,31% | +1,47% | +0,64% | +5,85% |
-| Euro (venda, PTAX) | R$ 6,1643 | 2026-12-16 | -0,91% | -0,36% | -2,31% | -3,92% |
+| Dólar comercial (venda, PTAX) | R$ 5,7256 | 2026-12-17 | -0,75% | -0,15% | -1,03% | +3,93% |
+| Euro (venda, PTAX) | R$ 6,1270 | 2026-12-17 | -0,61% | -0,91% | -3,75% | -5,38% |
 
 ## Juros e inflação
 
 | Indicador | Último | Referência | Acumulado 12 meses | No ano |
 |---|---|---|---|---|
-| Meta Selic (Copom) | 13,75% a.a. | 2026-12-17 | — | — |
+| Meta Selic (Copom) | 13,75% a.a. | 2026-12-18 | — | — |
 | IPCA (variação mensal) | 0,36% | 2026-11 | 4,82% | 4,47% |
 | IGP-M (variação mensal) | 1,24% | 2026-11 | 6,26% | 6,28% |
 
@@ -29,8 +29,8 @@ _Não gerado nesta execução (sem GEMINI_API_KEY)._
 
 ## Saúde da coleta
 
-- Última execução: 2026-12-17T02:04:06+00:00 (0,0 h atrás)
-- Duração mediana: 3,78 s · taxa de sucesso: 100,0% · 24 execuções registradas
+- Última execução: 2026-12-18T01:14:46+00:00 (0,0 h atrás)
+- Duração mediana: 3,81 s · taxa de sucesso: 100,0% · 25 execuções registradas
 - Intervalo mediano entre coletas: 23,9 h
 
 _Fonte: Banco Central do Brasil, SGS (api.bcb.gov.br)._
