@@ -1,19 +1,19 @@
 {
   "analise": {
-    "data_referencia": "2026-12-24",
+    "data_referencia": "2026-12-25",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 5.6568,
-        "ultima_data": "2026-12-23",
+        "ultimo_valor": 5.6779,
+        "ultima_data": "2026-12-24",
         "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": -0.12,
-        "var_7d_pct": -1.95,
-        "var_30d_pct": -5.26,
-        "var_12m_pct": 1.66,
+        "var_1d_pct": 0.37,
+        "var_7d_pct": -0.83,
+        "var_30d_pct": -3.06,
+        "var_12m_pct": 2.58,
         "min_30d": 5.543,
         "max_30d": 5.8825,
         "anomalias": [
@@ -29,14 +29,14 @@
         "nome": "Euro (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 6.0358,
-        "ultima_data": "2026-12-23",
+        "ultimo_valor": 6.0765,
+        "ultima_data": "2026-12-24",
         "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": -0.44,
-        "var_7d_pct": -2.08,
-        "var_30d_pct": -7.25,
-        "var_12m_pct": -7.88,
+        "var_1d_pct": 0.67,
+        "var_7d_pct": -0.82,
+        "var_30d_pct": -5.44,
+        "var_12m_pct": -6.85,
         "min_30d": 6.0358,
         "max_30d": 6.4413,
         "anomalias": [
@@ -59,7 +59,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2026-12-24",
+        "ultima_data": "2026-12-25",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -109,13 +109,6 @@
       },
       {
         "indicador": "euro",
-        "tipo": "variacao",
-        "severidade": "media",
-        "mensagem": "Euro (venda, PTAX) variou -2,08% em 7 dias (limite 2,0%).",
-        "valor": -2.08
-      },
-      {
-        "indicador": "euro",
         "tipo": "anomalia",
         "severidade": "media",
         "mensagem": "Euro (venda, PTAX): variação diária atípica de +8,98% em 2026-10-26 (z = 13,0).",
@@ -145,10 +138,10 @@
     ]
   },
   "saude": {
-    "execucoes": 29,
-    "ultima_execucao": "2026-12-24T02:17:02+00:00",
+    "execucoes": 30,
+    "ultima_execucao": "2026-12-25T02:11:53+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.76,
+    "duracao_mediana_s": 3.57,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
