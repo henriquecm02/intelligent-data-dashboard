@@ -1,51 +1,38 @@
 {
   "analise": {
-    "data_referencia": "2026-12-26",
+    "data_referencia": "2026-12-29",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 5.6779,
-        "ultima_data": "2026-12-24",
-        "dias_desde_ultimo_dado": 2,
+        "ultimo_valor": 5.6691,
+        "ultima_data": "2026-12-28",
+        "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": 0.37,
-        "var_7d_pct": -0.83,
-        "var_30d_pct": -3.06,
-        "var_12m_pct": 2.58,
-        "min_30d": 5.543,
-        "max_30d": 5.8825,
-        "anomalias": [
-          {
-            "data": "2026-10-26",
-            "variacao_pct": 9.19,
-            "z": 13.1,
-            "valor": 5.5007
-          }
-        ]
+        "var_1d_pct": -0.15,
+        "var_7d_pct": -0.12,
+        "var_30d_pct": 2.27,
+        "var_12m_pct": 2.31,
+        "min_30d": 5.5501,
+        "max_30d": 5.7868,
+        "anomalias": []
       },
       "euro": {
         "nome": "Euro (venda, PTAX)",
         "unidade": "R$",
         "frequencia": "diaria",
-        "ultimo_valor": 6.0765,
-        "ultima_data": "2026-12-24",
-        "dias_desde_ultimo_dado": 2,
+        "ultimo_valor": 6.0529,
+        "ultima_data": "2026-12-28",
+        "dias_desde_ultimo_dado": 1,
         "dias_uteis_desde_ultimo_dado": 1,
-        "var_1d_pct": 0.67,
-        "var_7d_pct": -0.82,
-        "var_30d_pct": -5.44,
-        "var_12m_pct": -6.85,
+        "var_1d_pct": -0.39,
+        "var_7d_pct": -0.44,
+        "var_30d_pct": -0.19,
+        "var_12m_pct": -7.27,
         "min_30d": 6.0358,
-        "max_30d": 6.4413,
+        "max_30d": 6.2783,
         "anomalias": [
-          {
-            "data": "2026-10-26",
-            "variacao_pct": 8.98,
-            "z": 13.0,
-            "valor": 6.1487
-          },
           {
             "data": "2026-11-27",
             "variacao_pct": -3.8,
@@ -59,7 +46,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2026-12-26",
+        "ultima_data": "2026-12-29",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -101,20 +88,6 @@
     },
     "alertas": [
       {
-        "indicador": "dolar",
-        "tipo": "anomalia",
-        "severidade": "media",
-        "mensagem": "Dólar comercial (venda, PTAX): variação diária atípica de +9,19% em 2026-10-26 (z = 13,1).",
-        "valor": 9.19
-      },
-      {
-        "indicador": "euro",
-        "tipo": "anomalia",
-        "severidade": "media",
-        "mensagem": "Euro (venda, PTAX): variação diária atípica de +8,98% em 2026-10-26 (z = 13,0).",
-        "valor": 8.98
-      },
-      {
         "indicador": "euro",
         "tipo": "anomalia",
         "severidade": "media",
@@ -138,14 +111,14 @@
     ]
   },
   "saude": {
-    "execucoes": 31,
-    "ultima_execucao": "2026-12-26T02:03:29+00:00",
+    "execucoes": 32,
+    "ultima_execucao": "2026-12-29T04:08:14+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.38,
+    "duracao_mediana_s": 3.57,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
-    "linhas_novas_ultima": 1
+    "linhas_novas_ultima": 5
   },
   "resumo": null
 }
