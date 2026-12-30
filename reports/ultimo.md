@@ -1,4 +1,4 @@
-# Indicadores econômicos · referência 2026-12-29
+# Indicadores econômicos · referência 2026-12-30
 
 ## Resumo (gerado por IA)
 
@@ -8,27 +8,27 @@ _Não gerado nesta execução (sem GEMINI_API_KEY)._
 
 | Indicador | Último | Data | 1 dia | 7 dias | 30 dias | 12 meses |
 |---|---|---|---|---|---|---|
-| Dólar comercial (venda, PTAX) | R$ 5,6691 | 2026-12-28 | -0,15% | -0,12% | +2,27% | +2,31% |
-| Euro (venda, PTAX) | R$ 6,0529 | 2026-12-28 | -0,39% | -0,44% | -0,19% | -7,27% |
+| Dólar comercial (venda, PTAX) | R$ 5,6797 | 2026-12-29 | +0,19% | +0,29% | +2,47% | +1,90% |
+| Euro (venda, PTAX) | R$ 6,0546 | 2026-12-29 | +0,03% | -0,13% | -0,16% | -7,70% |
 
 ## Juros e inflação
 
 | Indicador | Último | Referência | Acumulado 12 meses | No ano |
 |---|---|---|---|---|
-| Meta Selic (Copom) | 13,75% a.a. | 2026-12-29 | — | — |
+| Meta Selic (Copom) | 13,75% a.a. | 2026-12-30 | — | — |
 | IPCA (variação mensal) | 0,36% | 2026-11 | 4,82% | 4,47% |
-| IGP-M (variação mensal) | 1,24% | 2026-11 | 6,26% | 6,28% |
+| IGP-M (variação mensal) | 0,43% | 2026-12 | 6,73% | 6,73% |
 
 ## Alertas
 
 - **media** · Euro (venda, PTAX): variação diária atípica de -3,80% em 2026-11-27 (z = -3,0).
 - **media** · IPCA (variação mensal): acumulado em 12 meses de 4,82% acima de 4,5%.
-- **media** · IGP-M (variação mensal): acumulado em 12 meses de 6,26% acima de 6,0%.
+- **media** · IGP-M (variação mensal): acumulado em 12 meses de 6,73% acima de 6,0%.
 
 ## Saúde da coleta
 
-- Última execução: 2026-12-29T04:08:14+00:00 (0,0 h atrás)
-- Duração mediana: 3,57 s · taxa de sucesso: 100,0% · 32 execuções registradas
+- Última execução: 2026-12-30T02:28:14+00:00 (0,0 h atrás)
+- Duração mediana: 3,76 s · taxa de sucesso: 100,0% · 33 execuções registradas
 - Intervalo mediano entre coletas: 23,9 h
 
 _Fonte: Banco Central do Brasil, SGS (api.bcb.gov.br)._
