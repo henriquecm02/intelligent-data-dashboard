@@ -1,6 +1,6 @@
 {
   "analise": {
-    "data_referencia": "2027-01-01",
+    "data_referencia": "2027-01-02",
     "indicadores": {
       "dolar": {
         "nome": "Dólar comercial (venda, PTAX)",
@@ -8,7 +8,7 @@
         "frequencia": "diaria",
         "ultimo_valor": 5.6768,
         "ultima_data": "2026-12-31",
-        "dias_desde_ultimo_dado": 1,
+        "dias_desde_ultimo_dado": 2,
         "dias_uteis_desde_ultimo_dado": 1,
         "var_1d_pct": 0.0,
         "var_7d_pct": -0.02,
@@ -24,7 +24,7 @@
         "frequencia": "diaria",
         "ultimo_valor": 6.0106,
         "ultima_data": "2026-12-31",
-        "dias_desde_ultimo_dado": 1,
+        "dias_desde_ultimo_dado": 2,
         "dias_uteis_desde_ultimo_dado": 1,
         "var_1d_pct": -0.3,
         "var_7d_pct": -1.08,
@@ -46,7 +46,7 @@
         "unidade": "% a.a.",
         "frequencia": "diaria",
         "ultimo_valor": 13.75,
-        "ultima_data": "2027-01-01",
+        "ultima_data": "2027-01-02",
         "mudancas_recentes": [
           {
             "data": "2026-06-18",
@@ -111,14 +111,14 @@
     ]
   },
   "saude": {
-    "execucoes": 35,
-    "ultima_execucao": "2027-01-01T02:29:27+00:00",
+    "execucoes": 36,
+    "ultima_execucao": "2027-01-02T02:27:02+00:00",
     "horas_desde_ultima": 0.0,
-    "duracao_mediana_s": 3.68,
+    "duracao_mediana_s": 3.7,
     "duracao_max_s": 6.48,
     "intervalo_mediano_h": 23.9,
     "taxa_sucesso_pct": 100.0,
-    "linhas_novas_ultima": 3
+    "linhas_novas_ultima": 1
   },
   "resumo": null
 }
